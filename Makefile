@@ -3,7 +3,7 @@
 #
 
 # -- DO NOT CHANGE THE REST OF FILE --
-SUBDIRS = Kernel FaCT++ FaCT++.JNI FaCT++.C
+SUBDIRS = Kernel FaCT++ FaCT++.C
 #SUBDIRS = Kernel Tests
 
 include Makefile.include
@@ -12,13 +12,13 @@ include Makefile.include
 
 .PHONY: kernel
 kernel:
-	make -C Kernel
+	make -C Kernel -j1
 
 .PHONY: fpp_lisp
 fpp_lisp: kernel
-	make -C FaCT++
+	make -C FaCT++ -j1
 
 .PHONY: fpp_jni
 fpp_jni: kernel
-	make -C FaCT++.JNI
+	make -C FaCT++.JNI -j1
 

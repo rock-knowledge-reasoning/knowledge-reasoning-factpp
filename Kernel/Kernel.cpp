@@ -31,7 +31,7 @@ const char* ReasoningKernel :: Copyright =
 const char* ReasoningKernel :: ReleaseDate = "23 August 2015";
 
 // print the FaCT++ information only once
-static bool KernelFirstRun = true;
+static bool KernelFirstRun = false;
 
 // debug related individual/values switch
 //#define FPP_DEBUG_PRINT_RELATED_PROGRESS

@@ -21,7 +21,7 @@ GCC_44_OPT = $(GCC_43_OPT)
 
 # define architecture; it will affect file extentions, dynamic flags.
 # now LINUX, WINDOWS(untested), MACOSX are supported
-OS = MACOSX
+OS = LINUX
 
 # ALL_DEF is an external defines
 GENERAL_DEFINES = $(GCC_OPT_OPT) $(ALL_DEF)
